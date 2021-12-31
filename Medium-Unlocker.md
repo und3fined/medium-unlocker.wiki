@@ -1,7 +1,3 @@
-
-
-# Medium Unlocker
-
 Read Medium content without limit!
 
 Like Medium Unlimited. The addons will help for me unlock limited reader post in medium.com
