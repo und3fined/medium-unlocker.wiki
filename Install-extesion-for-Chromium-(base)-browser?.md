@@ -11,7 +11,7 @@ Please follow the below steps to add the extension
 5. Click on **Load unpacked** button on the top left and select the extracted folder (from step 2)
 6. Visit any page in Medium and .... Tadaaaaa!
 
-# # Install extension for MS Edge
+# Install extension for MS Edge
 
 1. First, download the latest extension from release page: https://github.com/und3fined/medium-unlocker/releases/latest
 2. Extract the downloaded .zip file and note the extracted path
