@@ -12,6 +12,6 @@ Listed domain fork from Medium Unlimited and add one more domain.
 
 If need unlock a new domain, please ping to me!
 
-### Install extesion for Chromium (base) browser?
+# Install extesion for Chromium (base) browser?
 
 Visit this page -> https://github.com/und3fined/medium-unlocker/wiki/Install-extesion-for-Chromium-(base)-browser%3F
