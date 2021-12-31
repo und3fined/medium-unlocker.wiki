@@ -14,5 +14,4 @@ If need unlock a new domain, please ping to me!
 
 ### Install extesion for Chromium (base) browser?
 
-- Google Chrome -> https://github.com/und3fined/medium-unlocker/wiki/Install-extension-for-Chrome
-- Microsoft Edge -> 
+Visit this page -> https://github.com/und3fined/medium-unlocker/wiki/Install-extesion-for-Chromium-(base)-browser%3F
