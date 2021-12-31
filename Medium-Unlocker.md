@@ -3,6 +3,7 @@ Read Medium content without limit!
 Like Medium Unlimited. The addons will help for me unlock limited reader post in medium.com
 
 - Why do i need to make it?
+
 After Medium update to graphql version. Legacy way bypass can't work. I make it use for me and share for everyone.
 
 Listed domain fork from Medium Unlimited and add one more domain.
