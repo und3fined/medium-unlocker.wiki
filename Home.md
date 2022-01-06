@@ -14,4 +14,16 @@ If need unlock a new domain, please ping to me!
 
 # Install extesion for Chromium (base) browser?
 
-Visit this page -> https://github.com/und3fined/medium-unlocker/wiki/Install-extension-for-Chromium-(base)-browser
+Currently, Extension avaliable in Firefox, Chrome and Edge
+
+<p align="center">
+  <a href="https://addons.mozilla.org/firefox/addon/medium-unlocker" target="_blank">
+    <img width="149" height="48" src="https://github.com/und3fined/medium-unlocker/blob/main/badges/Firefox.png?raw=true">
+  </a>
+  <a href="https://chrome.google.com/webstore/detail/heikhhbkgpfclbhidmjebagbmnkcmkfk" target="_blank">
+    <img width="178" height="48" src="https://github.com/und3fined/medium-unlocker/blob/main/badges/Chrome.png?raw=true">
+  </a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/medium-unlocker/fdnjgkpbbjgmolfhobejeoglagepngpe" target="_blank">
+    <img width="186" height="48" src="https://github.com/und3fined/medium-unlocker/blob/main/badges/Edge.png?raw=true">
+  </a>
+</p>
