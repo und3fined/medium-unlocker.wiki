@@ -1,3 +1,10 @@
+
+```
+Page use for slow approved Extension in Google Chrome and Microsoft Edge!
+It's not recommend
+```
+
+
 Any bug please report to Issues page.
 
 # Install extension for Chrome
