@@ -1,10 +1,6 @@
-
 ```
-Page use for slow approved Extension in Google Chrome and Microsoft Edge!
-It's not recommend
+MS Edge never support for new domain from 14 Mar 2022. Please usage below tip for install the extension
 ```
-
-
 Any bug please report to Issues page.
 
 # Install extension for Chrome
